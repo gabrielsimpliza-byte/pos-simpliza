@@ -1,0 +1,7 @@
+{
+  "name": "Simpliza POS System",
+  "description": "A mobile-first Point of Sale (POS) application designed for waiters to manage tables, take orders, and process payments efficiently.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
